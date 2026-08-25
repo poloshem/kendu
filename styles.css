@@ -477,6 +477,43 @@ input:focus, select:focus, textarea:focus{ outline:2px solid var(--teal); outlin
   .stat-strip .stat:nth-child(2n+1){ border-left:none; }
   .footer-grid{ grid-template-columns:repeat(2,1fr); }
   .form-grid{ grid-template-columns:1fr; }
+
+  .main-nav.mobile-open{
+    display:block;
+    position:absolute;
+    top:100%;
+    left:0;
+    right:0;
+    background:var(--cream);
+    border-bottom:1px solid var(--sage-line);
+    padding:16px var(--edge);
+    box-shadow:0 10px 30px rgba(30,43,34,0.12);
+    z-index:99;
+  }
+  .main-nav.mobile-open > ul{
+    flex-direction:column;
+    gap:2px;
+  }
+  .main-nav.mobile-open .nav-item > a,
+  .main-nav.mobile-open .nav-item > button{
+    width:100%;
+    justify-content:space-between;
+    padding:12px 10px;
+  }
+  .main-nav.mobile-open .dropdown{
+    position:static;
+    opacity:1;
+    visibility:visible;
+    transform:none;
+    box-shadow:none;
+    border:none;
+    background:var(--sage);
+    padding:4px 0 4px 16px;
+    display:none;
+  }
+  .main-nav.mobile-open .nav-item.open .dropdown{
+    display:block;
+  }
 }
 @media (max-width: 560px){
   .logo .name-full{ display:none; }
